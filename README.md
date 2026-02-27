@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Nourah 👋
 
-<!--
-**naanaib/naanaib** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Master’s Student in Artificial Intelligence  
+📍 Saudi Arabia  
 
-Here are some ideas to get you started:
+## 🔍 About Me
+I am passionate about Artificial Intelligence, Optimization, and AI Engineering.  
+Currently exploring Machine Learning, NLP, LLM applications, and mathematical optimization models.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Current Focus
+- AI + Optimization integration
+- Gurobi & Mathematical Modeling
+- Metaheuristics (GA, PSO, DE)
+- LLM-based Applications
+- AI System Development
+
+## 🛠 Tech Stack
+Python | Gurobi | Scikit-learn | PyTorch | Hugging Face | LangChain | Git
+
+## 📌 Projects
+🔹 AI-Based Optimization Project (In Progress)  
+🔹 Metaheuristic vs ML Modeling (Coming Soon)  
+🔹 LLM-powered Intelligent Assistant (Planned)
+
+---
+
+💡 Building intelligent systems step by step.
